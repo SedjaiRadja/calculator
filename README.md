@@ -9,13 +9,13 @@ A web app to perform basic calculations.
 - Division (÷)
 - Works on any browser
 
-##Technologies
+## Technologies
 
 - HTML
 - CSS
 - JavaScript
 
-##Usage
+## Usage
 
 - Open index.html in your browser
 - Enter numbers and operators to perform calculations
