@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <title>calculator project</title>
+    <link rel="stylesheet" href="calculator.css" />
+  </head>
+  <body>
+    <div class="calc">
+      <input class="input-js-display" readonly />
+      <div class="div">
+        <button onclick="calcul('+')" class="action">+</button>
+        <button onclick="calcul(1)" class="num">1</button>
+        <button onclick="calcul(2)" class="num">2</button>
+        <button onclick="calcul(3)" class="num">3</button>
+        <button onclick="calcul('*')" class="action">*</button>
+        <button onclick="calcul(4)" class="num">4</button>
+        <button onclick="calcul(5)" class="num">5</button>
+        <button onclick="calcul(6)" class="num">6</button>
+        <button onclick="calcul('-')" class="action">-</button>
+        <button onclick="calcul(7)" class="num">7</button>
+        <button onclick="calcul(8)" class="num">8</button>
+        <button onclick="calcul(9)" class="num">9</button>
+        <button onclick="calcul('/')" class="action">/</button>
+        <button onclick="calcul(0)" class="num">0</button>
+        <button onclick="calcul('.')" class="num">.</button>
+        <button onclick="somme()" class="num">=</button>
+        <button onclick="clearDisplay()" class="action">C</button>
+      </div>
+    </div>
+
+    <script src="calculator.js"></script>
+  </body>
+</html>
